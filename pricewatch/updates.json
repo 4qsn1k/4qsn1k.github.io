@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "pricewatch@mj.home": {
+      "updates": [
+        {
+          "version": "0.1.2",
+          "update_link": "https://4qsn1k.github.io/pricewatch/pricewatch.xpi",
+          "update_hash": "sha256:c087a137e83d607fd18f8d2bb10ce57f745cca8827a71c8a65f0b2f261550627"
+        }
+      ]
+    }
+  }
+}
